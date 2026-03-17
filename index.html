@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Ugadi | Magneq Softwares</title>
+    <meta name="description" content="Happy Ugadi Wishes from Magneq Softwares. Explore the history and significance of the festival.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <audio id="bg-music" loop preload="auto">
+        <source src="audio.mpeg">
+    </audio>
+
+    <button id="music-btn" class="music-btn" aria-label="Toggle Music">
+        <i class="fas fa-volume-mute" id="music-icon"></i> <span id="music-text">Play Music</span>
+    </button>
+
+    <div id="loader" class="loader">
+        <div class="loader-decor decor-top-left"></div>
+        <div class="loader-decor decor-top-right"></div>
+        <div class="loader-decor decor-bottom-left"></div>
+        <div class="loader-decor decor-bottom-right"></div>
+        <div class="loader-content">
+            <img src="assets/logo.png" alt="Ugadi Logo" class="loader-logo glow pulse-anim">
+            <h1 class="loader-text pulse-anim">Gathering Divine Blessings...</h1>
+            <br>
+            <button id="greetings-btn" class="greetings-btn">Open Greetings <i class="fas fa-gift"></i></button>
+        </div>
+    </div>
+
+    <div class="home-section">
+        <div class="slider-container">
+            <div class="slide active" style="background-image: url('assets/slider1.png')"></div>
+            <div class="slide" style="background-image: url('assets/slider2.png')"></div>
+            <div class="slide" style="background-image: url('assets/slider3.png')"></div>
+            <div class="slider-overlay"></div>
+        </div>
+
+        <header class="header">
+            <div class="logo-container reveal-top">
+                 <img src="assets/logo.png" alt="Ugadi Logo" class="logo">
+                 <h1>Ugadi Utsav</h1>
+            </div>
+        </header>
+
+        <section class="hero section">
+            <div class="hero-text glass-card reveal-zoom">
+                <h2 class="animate-gradient-text title-large">Happy Ugadi</h2>
+                <h3 class="subtitle">Wishing You a Year of Joy and Prosperity</h3>
+                <div class="divider"></div>
+                <p class="company-wish">Warm Wishes from <span class="highlight bold">Magneq Softwares</span></p>
+                <button class="explore-btn" onclick="scrollToHistory()">Discover the History <i class="fas fa-arrow-down"></i></button>
+            </div>
+        </section>
+    </div>
+
+    <main class="main-content">
+        <section id="history" class="history section">
+            <div class="history-card glass-card reveal-up">
+                <h2 class="section-title">The Essence of Ugadi</h2>
+                <div class="history-content">
+                    <p>Ugadi is the beautiful amalgamation of two Sanskrit words: <strong>"Yuga"</strong> (meaning age) and <strong>"Adi"</strong> (meaning beginning). It marks the magnificent New Year's Day for the states of Andhra Pradesh, Telangana, and Karnataka in India.</p>
+                    <p>This auspicious festival heralds the arrival of spring and fresh beginnings. Families gather to celebrate with the symbolic <strong>"Ugadi Pachadi"</strong>, an exquisite dish combining six different tastes—sweet (jaggery), sour (tamarind), salty (salt), bitter (neem), astringent (raw mango), and piquant (chili)—representing the different shades and experiences of life.</p>
+                    <p>Historically and astronomically, Ugadi aligns with observing the cycles of the moon, emphasizing the timeless importance of staying rooted directly to nature and embracing the cosmic rhythms.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="videos-section reveal-up">
+            <h2 class="section-title">Festive Celebrations</h2>
+            <div class="videos-row">
+                <div class="video-wrapper">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/mXQG74EDblE?si=X3rju3TdMjU96fT0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="video-wrapper">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/QCRnum2oMU8?si=awr7ig6RQYPuzyRv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="video-wrapper">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/omt_Q4JKbuw?si=WBkW3LDhU0QZKNoM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer reveal-up">
+        <p>&copy; 2026 Magneq Softwares. All rights reserved.</p>
+    </footer>
+
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="app.js"></script>
+</body>
+</html>
